@@ -1,0 +1,102 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* Tailwind Layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Layer Overrides */
+@layer base {
+  * {
+    font-family: 'Inter', sans-serif;
+  }
+
+  body {
+    @apply bg-white text-gray-900;
+  }
+
+  /* ---------------------------------------------------
+     PROFESSIONAL BLUE & WHITE COLOR PALETTE
+     --------------------------------------------------- */
+  :root {
+    --primary-blue: #2563eb;      /* Rich professional blue */
+    --dark-blue: #1e40af;         /* Darker blue for headers/emphasis */
+    --light-blue: #3b82f6;        /* Lighter blue for accents */
+    --accent-blue: #60a5fa;       /* Soft blue for highlights */
+    --navy-blue: #1e293b;         /* Deep navy for text */
+    --bg-light: #f8fafc;          /* Light background */
+    --bg-white: #ffffff;          /* Pure white */
+    --text-primary: #0f172a;      /* Primary text color */
+    --text-secondary: #475569;    /* Secondary text color */
+    --border-color: #e2e8f0;      /* Border color */
+  }
+
+  /* FIX: Make form input text visible */
+  input,
+  textarea,
+  select {
+    color: var(--text-primary) !important;
+    background-color: white;
+    border: 1px solid var(--border-color);
+  }
+
+  /* Placeholder styling */
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.7;
+  }
+
+  /* Focus states for inputs */
+  input:focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+}
+
+/* ---------------------------------------------------
+   Utility Classes for Custom Colors
+   --------------------------------------------------- */
+@layer utilities {
+  /* Background Colors */
+  .bg-primary-blue { background-color: var(--primary-blue); }
+  .bg-dark-blue { background-color: var(--dark-blue); }
+  .bg-light-blue { background-color: var(--light-blue); }
+  .bg-accent-blue { background-color: var(--accent-blue); }
+  .bg-navy-blue { background-color: var(--navy-blue); }
+  .bg-light { background-color: var(--bg-light); }
+
+  /* Text Colors */
+  .text-primary-blue { color: var(--primary-blue); }
+  .text-dark-blue { color: var(--dark-blue); }
+  .text-light-blue { color: var(--light-blue); }
+  .text-accent-blue { color: var(--accent-blue); }
+  .text-navy-blue { color: var(--navy-blue); }
+  .text-primary { color: var(--text-primary); }
+  .text-secondary { color: var(--text-secondary); }
+
+  /* Border Colors */
+  .border-primary-blue { border-color: var(--primary-blue); }
+  .border-dark-blue { border-color: var(--dark-blue); }
+  .border-light-blue { border-color: var(--light-blue); }
+  .border-accent-blue { border-color: var(--accent-blue); }
+  .border-navy-blue { border-color: var(--navy-blue); }
+  .border-light { border-color: var(--border-color); }
+
+  /* Hover Effects */
+  .hover-primary-blue:hover { background-color: var(--primary-blue); }
+  .hover-dark-blue:hover { background-color: var(--dark-blue); }
+
+  /* Gradient Backgrounds */
+  .bg-blue-gradient {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+  }
+
+  .bg-light-gradient {
+    background: linear-gradient(135deg, var(--bg-white) 0%, var(--bg-light) 100%);
+  }
+}
